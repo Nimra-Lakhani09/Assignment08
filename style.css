@@ -1,0 +1,91 @@
+body{
+background-image: linear-gradient(to bottom right, rgb(196, 63, 86), rgb(136, 6, 136), rgb(17, 17, 86),rgb(17, 17, 86));
+background-repeat: no-repeat;
+height: 800px;
+}
+.container{
+    font-family: Arial, Helvetica, sans-serif;
+    color:white;
+   
+}
+.navbar{
+display: flex;
+    margin-top:40px;
+}
+ul{
+    display: flex;
+    list-style-type:none;
+    margin-left: 400px;
+    
+}
+li{
+  margin-left:35px;
+  font-size: 15px;
+  font-weight: bold;
+  
+}
+h3{
+ 
+     margin-top: 10px;
+     font-size: 32px;
+     margin-left: 130px;
+}
+#sign{
+    padding-left: 18px;
+    padding-right: 18px;
+    color:rgb(152, 24, 152);
+    font-weight:bolder;
+    border-radius: 20px;
+    border-color: white;
+}
+#paint{
+    margin-top: -24px;
+     
+}
+#start{
+    color:white;
+    background-color: rgb(198, 19, 198);
+    border: none;
+    padding: 18px;
+    font-size: 20px;
+    border-radius: 4px;
+   margin-left:1055px;
+   margin-top:50px;
+}
+
+
+ .sec{
+    margin-left: 1115px;
+    margin-top: -450px;
+    font-size: 55px;
+ }
+ #one{
+    margin-left: 940px;
+    margin-top: -40px;
+    font-size: 50px;
+    letter-spacing: 20px;
+    font-weight: lighter;
+    color:rgb(214, 198, 198);
+ }
+ hr{
+    margin-right: 90px;
+    margin-top:-12px;
+ }
+ .para{
+    margin-right: 88px;
+    text-align: right;
+    color: rgb(214, 198, 198);
+ }
+ #three{
+    text-align: center;
+    margin-top: 50px;
+    font-size: 15px;
+    color: rgb(214, 198, 198);
+ }
+ li:hover{
+    color:black;
+ }
+ #sign:hover{
+    background-color:rgb(152, 24, 152);
+    color: white;
+ }
